@@ -36,7 +36,7 @@ export function HeroSection() {
         <figure className="stage reveal" style={{ animationDelay: '.2s' }}>
           <div className="stage-photo">
             <img
-              src="/images/machine-real.png"
+              src="/images/machine-front.png"
               alt="OMQ100C 一鍵式快速影像瞬檢機正面，白色機身印有紅色品牌標誌，量測腔內放置綠色工件"
               fetchPriority="high"
             />

@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Phone } from 'lucide-react'
 import { ContactLink, OpenLeadButton, SpecsNavLink } from '@/components/action-buttons'
 
@@ -5,22 +6,23 @@ export function SiteHeader() {
   return (
     <header className="nav">
       <div className="wrap">
-        <a className="brand" href="#top" aria-label="漢德威自動化 HDW 回到頂部">
-          <span className="brand-mark" aria-hidden="true">HDW</span>
+        <a className="brand" href="#top" aria-label="漢德威自動化科技股份有限公司 回到頂部">
+          <Image className="brand-logo" src="/images/headway-logo.png" alt="" width={500} height={326} priority />
           <span className="brand-name">
-            <strong>漢德威自動化</strong>
-            <span>HANDWAY AUTOMATION</span>
+            <strong>漢德威自動化科技股份有限公司</strong>
+            <span>HEADWAY TRADING</span>
           </span>
         </a>
         <nav className="nav-links" aria-label="主要導覽">
           <a href="#why">核心優勢</a>
           <a href="#resources">產品資源</a>
           <SpecsNavLink />
+          <a href="#faq">常見問題FAQ</a>
           <a href="#contact">聯絡我們</a>
         </nav>
-        <ContactLink className="btn btn-red btn-sm">
+        <ContactLink className="btn btn-red btn-sm nav-cta">
           <Phone aria-hidden="true" />
-          快速聯絡
+          <span className="nav-cta-label">快速聯絡</span>
         </ContactLink>
       </div>
     </header>
