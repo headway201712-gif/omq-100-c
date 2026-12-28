@@ -16,6 +16,7 @@ export function SiteHeader() {
           <a href="#why">核心優勢</a>
           <a href="#resources">產品資源</a>
           <SpecsNavLink />
+          <a href="#faq">常見問題FAQ</a>
           <a href="#contact">聯絡我們</a>
         </nav>
         <ContactLink className="btn btn-red btn-sm">

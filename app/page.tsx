@@ -1,5 +1,7 @@
 import { ContactSection } from '@/components/contact-section'
+import { FaqSection } from '@/components/faq-section'
 import { HeroSection } from '@/components/hero-section'
+import { SavingsBanner } from '@/components/savings-banner'
 import { ResourcesSection } from '@/components/resources-section'
 import { MobileCta, SiteFooter, SiteHeader } from '@/components/site-chrome'
 import { SiteInteractionsProvider } from '@/components/site-interactions'
@@ -12,7 +14,9 @@ export default function Page() {
       <main id="top">
         <HeroSection />
         <WhySection />
+        <SavingsBanner />
         <ResourcesSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <SiteFooter />
